@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  markaz-ai:
+    build: .
+    container_name: markaz-ai-app
+    ports:
+      - "80:80"
+    restart: always

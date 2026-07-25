@@ -1,0 +1,2 @@
+URL 1: https://cxtgijqlgvbyjiutrgxg.supabase.co/storage/v1/object/public/Avatar/20260305_233524.png
+URL 2: https://cxtgijqlgvbyjiutrgxg.supabase.co/storage/v1/object/public/Avatar/20260305_233524.png

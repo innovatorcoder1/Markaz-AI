@@ -1,0 +1,194 @@
+.section-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.section-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.role-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.role-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(168, 85, 247, 0.3);
+    border-color: rgba(168, 85, 247, 0.5);
+}
+
+.role-card:hover .role-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.waves {
+    position: relative;
+    width: 100%;
+    height: 15vh;
+    min-height: 100px;
+    max-height: 150px;
+    margin-bottom: -7px;
+}
+
+.parallax>use {
+    animation: move-forever 25s cubic-bezier(.55, .5, .45, .5) infinite;
+}
+
+.parallax>use:nth-child(1) {
+    animation-delay: -2s;
+    animation-duration: 7s;
+}
+
+.parallax>use:nth-child(2) {
+    animation-delay: -3s;
+    animation-duration: 10s;
+}
+
+.parallax>use:nth-child(3) {
+    animation-delay: -4s;
+    animation-duration: 13s;
+}
+
+.parallax>use:nth-child(4) {
+    animation-delay: -5s;
+    animation-duration: 20s;
+}
+
+@keyframes move-forever {
+    0% {
+        transform: translate3d(-90px, 0, 0);
+    }
+
+    100% {
+        transform: translate3d(85px, 0, 0);
+    }
+}
+
+@media (max-width: 900px) {
+    .section-card {
+        flex-direction: column !important;
+    }
+
+    .section-card>div:first-child {
+        min-width: 100% !important;
+        flex: 0 0 auto !important;
+        padding: 20px !important;
+    }
+
+    .section-card h3 {
+        font-size: 20px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .comparison-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .vs-divider {
+        display: none !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 15px !important;
+    }
+
+    h2 {
+        font-size: 32px !important;
+    }
+
+    .section-card {
+        margin: 0 !important;
+        border-radius: 12px !important;
+    }
+
+    .role-card-content {
+        padding: 20px !important;
+    }
+}
+
+/* Responsive font sizes for dynamic styles */
+@media (max-width: 768px) {
+
+    [style*="fontSize: '48px'"],
+    [style*="fontSize: '52px'"] {
+        font-size: 32px !important;
+    }
+
+    [style*="fontSize: '36px'"] {
+        font-size: 28px !important;
+    }
+
+    [style*="fontSize: '40px'"] {
+        font-size: 30px !important;
+    }
+}
+
+/* Shared button styles from LandingPage */
+.enter-button {
+    padding: 16px 48px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    background: transparent;
+    border: 2px solid rgba(168, 85, 247, 0.5);
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    font-family: 'Outfit', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.enter-button:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.enter-button:hover {
+    border-color: #00c972;
+    box-shadow: 0 0 20px rgba(0, 201, 114, 0.4);
+    transform: translateY(-3px);
+    background: rgba(0, 201, 114, 0.1);
+}
+
+.enter-button:hover:before {
+    left: 100%;
+}
+
+.custom-agent-home-btn {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--primary-accent) 0%, #a855f7 100%) !important;
+    background-size: 200% 200% !important;
+    animation: gradientShift 5s infinite alternate;
+    color: white !important;
+    border: none !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.custom-agent-home-btn:hover {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 15px 35px rgba(168, 85, 247, 0.4) !important;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}

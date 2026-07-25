@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;700&display=swap');
+
+.welcome-text {
+    font-family: 'Outfit', sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: transparent;
+    background: linear-gradient(90deg, #00c972, #00ea87, #15a7e0);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: textShimmer 3s linear infinite, fadeInDown 1.5s ease-out;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.animated-line {
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00c972, #00ea87, #15a7e0);
+    margin: 0 auto 40px;
+    border-radius: 2px;
+    animation: expandLine 1.5s ease-out 0.5s forwards;
+}
+
+.enter-button {
+    padding: 16px 48px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    background: transparent;
+    border: 2px solid rgba(168, 85, 247, 0.5);
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1.5s ease-out 1s both;
+    font-family: 'Outfit', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.enter-button:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.enter-button:hover {
+    border-color: #00c972;
+    box-shadow: 0 0 20px rgba(0, 201, 114, 0.4);
+    transform: translateY(-3px);
+    background: rgba(0, 201, 114, 0.1);
+}
+
+.enter-button:hover:before {
+    left: 100%;
+}
+
+.tagline-container {
+    margin-top: 40px;
+    text-align: center;
+    animation: fadeInUp 1.5s ease-out 1.5s both;
+    padding: 0 20px;
+}
+
+.primary-tagline {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    color: #e2e8f0;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    font-weight: 300;
+}
+
+.highlight {
+    font-weight: 700;
+    color: #00c972;
+    text-shadow: 0 0 20px rgba(0, 201, 114, 0.3);
+}
+
+.secondary-tagline {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: #94a3b8;
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@keyframes textShimmer {
+    0% {
+        background-position: -200% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+@keyframes expandLine {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+
+    100% {
+        width: 200px;
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .welcome-text {
+        font-size: 2.5rem;
+        padding: 0 20px;
+    }
+
+    .animated-line {
+        max-width: 150px;
+    }
+
+    .primary-tagline {
+        font-size: 1.2rem;
+    }
+
+    .secondary-tagline {
+        font-size: 1rem;
+    }
+
+    .tagline-container {
+        margin-top: 30px;
+    }
+}
+
+.dev-credit {
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: rgba(148, 163, 184, 0.4);
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: 'Outfit', sans-serif;
+}
